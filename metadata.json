@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống Học liệu số & Tự học KHTN",
+  "description": "Nền tảng học liệu số và tự học Khoa học Tự nhiên (Vật lý, Hóa học, Sinh học) dành cho giáo viên và học sinh THCS với thí nghiệm ảo PhET, video thực nghiệm, sơ đồ tư duy tương tác, thẻ Flashcard 3D và hệ thống giao chấm bài tập.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
